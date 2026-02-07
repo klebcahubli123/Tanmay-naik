@@ -1,0 +1,229 @@
+body {
+            font-family: Arial, sans-serif;
+            margin:10px;
+            padding: 0;
+            background-color: #f7b2b2; /* Light gray background */
+            color: #333; /* Dark text */
+           
+        header {
+            background-color: #8adff7cd; /* Purple-blue header */
+            padding: 20px 10px 10px 10px;
+            margin-top: 10px;
+            display: flex;
+            width: 1500px;
+            height: 90px;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+             border-radius: 10px; /* Curved borders */
+        }
+
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: rgb(178, 164, 245);
+        }
+        .logo img {
+            width: 80px; /* Small logo size */
+            height: 80px;
+            margin-right:1px;
+            border-radius: 50%; /* Circular logo */
+        }
+        .search-bar {
+            flex: 2; /* Make it larger than before */
+            margin: 2px 20px;
+
+        }
+        .search-bar input {
+            width: 95%;
+            height: 40px;
+            padding: 12px; /* Medium size padding */
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 20px; /* Medium font size */
+        }
+        .menu-button {
+            background-color: #7490f5; /* Darker purple */
+            color: white;
+            border: none;
+            padding: 10px ;
+            border-radius: 5px;
+            cursor: pointer;
+            
+            
+        }
+        .menu-options {
+            display: none; /* Hidden by default, can be toggled with JS if needed, but keeping simple */
+            position: absolute;
+            background-color: white;
+            border: 10px solid #ccc;
+            border-radius: 5px;
+            top: 50px;
+            right: px;
+            z-index: 10;
+        }
+        .menu-options ul {
+            list-style: upper-roman;
+            padding: 0;
+            margin: 0;
+        }
+        .menu-options li {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .menu-options li:last-child {
+            border-bottom: none;
+        }
+        bu
+        .profile-icon {
+            width: 50px; /* Medium size */
+            height: 50px;
+            border-radius: 50%;
+            background-color: #b0eeca; /* Placeholder for image */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #110202;
+        }
+        .back-button {
+            background-color: #4CAF50; /* Green button */
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        .back-button:hover {
+            background-color: #45a049;
+        }
+        .categories {
+            display: flex;
+            justify-content: space-around;
+            padding: 20px;
+            background-color: #fff;
+            margin: 10px;
+            border-radius: 10px;
+            box-shadow:2px 5px rgba(0,0,0,0.1);
+        }
+        .category {
+            text-align: center;
+            width: 50px;
+              transform: translateY(10px);
+
+        }
+        .category img {
+            width: 120px; 
+            height: 120px;
+            border-radius:5px;
+             transition: transform 0.3s ease; 
+             gap: 40px;
+        }
+        .category p {
+            margin: 5px;
+            font-size: 25px;
+            row-gap: 20px;
+            transform: translateY(10px);
+
+        }
+        .section {
+            margin:20px;
+            padding:20px;
+            background-color: #f7f0f0;
+            border-radius:10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            width: 1500px;
+        }
+        .section h2 {
+            
+            margin-bottom: 15px;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            
+        }
+        .product {
+            width: 150px; 
+            text-align: center;
+            justify-content: space-between;
+            gap: 20px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            padding: 10px;
+            background-color: #fafafa;
+            transform: translateY(10px);
+        }
+        .product img {
+            width: 160px;
+            height: 160px;
+            border-radius: 5px;
+           transition: transform 0.3s ease;
+        }
+        .product p {
+            margin: 5px 0;
+            transform: translateY(10px);
+            font-size: 25px;
+        }
+        .discount {
+            color: #f88072;
+            font-weight: bold;
+        }
+        .price {
+            color: #75eba6; 
+        }
+        button{
+            width:  180px;
+            height: 160px;
+            background-color: khaki;
+            font-size: 5px;
+        }
+        button:hover{
+            background-color: rgb(252, 247, 152);
+        }
+        .popular-products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .popular-product {
+            width: 200px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            padding: 10px;
+            background-color: #fafafa;
+        }
+        .popular-product img {
+            width: 140%;
+            height: 120px;
+            border-radius: 5px;
+             transform: translateY(10px);
+             margin-bottom: 30px;
+        }
+        .popular-product h3 {
+            color: #667eea;
+            margin: 10px 0;
+            transform: translateY(10px);
+        }
+        .popular-product p {
+            margin: 5px 0;
+            transform: translateY(10px);
+            margin-bottom: 30px;
+        }
+        button{
+            width:99px;
+            height:28px;
+            background-color: khaki;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+        button:hover{
+            background-color: rgb(243, 249, 158);
+        }
+    
+

@@ -1,0 +1,84 @@
+body{
+   background-color: hwb(180 0% 0%);
+
+    font-style: italic;
+
+ }
+  .container{
+   
+    padding: 20px;
+    margin: 20px;
+    width: 400px;
+    height: 300px;
+    background-color: rgb(156, 231, 192);
+    border-color: black;
+    border-width: 2px;
+    border-radius: 15%;
+     padding: 40px 40px 40px 40px;
+     box-shadow: 10px 20px 20px color;
+    font-style: oblique;
+    border-radius: 15%;
+     padding: 40px 40px 40px 40px;
+     box-shadow: 10px 5px 5px cyan;
+    font-style: italic;
+    
+  }
+  .container:hover{
+    background-color: rgb(120, 193, 227);
+    box-shadow:5px 5px 5px 5px rgb(147, 245, 50)
+  }
+ 
+  .container input{
+    padding: 5px  5px 2px 2px ;
+    margin: 15px;
+    border-radius: 5%;
+    border-style: dark;
+    border-bottom-right-radius: 5%;
+    box-shadow: 5px 5px 5px 5px rgb(182, 242, 113);
+    background-color: rgb(118, 183, 241);
+    font-size: xxmedium;
+    font-style: italic;
+  }
+  
+  .container input:hover{
+    background-color: rgb(175, 142, 237);
+    box-shadow: 20px 15px 20px 15px rgb(245, 218, 109);
+  }
+  .container label{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: var();
+    font-size: large;
+    font-weight: 100;
+
+
+  }
+  .container label:hover{
+  background-color: rgb(220, 85, 141);
+  box-shadow: 10px 10px 10px 10px rgb(249, 148, 168);
+  }
+  .container button{
+    width: 10px;
+    height: 30px;
+    padding: 5px 5px 5px 5px;
+    border-radius: 30%;
+    background-color: rgb(33, 146, 146);
+
+  }
+  
+  .container button:hover{
+    box-shadow: 10px;
+  }
+
+  .topic{
+    text-align: center;
+    background-color: rgb(105, 131, 153);
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px 10px 10px 10px;
+    font-weight: 200;
+    border-radius: 20%;
+
+    
+  }
+  .topic:hover{
+    background-color: rgb(233, 80, 156);
+  }

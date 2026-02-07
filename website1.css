@@ -1,0 +1,58 @@
+ body {
+            font-family: Arial, sans-serif;
+            background-color: rgb(158, 237, 252);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            margin: 10px;
+        }
+        .login-container {
+           background-color: linear-gradient(135deg, #62bcfdc9, #c7e6f0); /* Light blue gradient */
+            padding: 20px;
+            border-radius: 15px; 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            height: 370px;
+            text-align: center;
+        }
+        .login-container h2 {
+            color: rgb(126, 153, 250);
+            margin-bottom: 20px;
+            text-decoration-style: solid;
+            font-size: 24px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            color: white;
+            margin-bottom: 5px;
+            text-size-adjust: inherit;
+            font-size: 20px;
+            
+        }
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"] {
+            width:100%;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            box-sizing: border-box;
+            border-color: black;
+        }
+        button {
+            width: 50%; /* Medium size */
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 19px;
+        }
+        button:hover {
+            background-color: #45a049;
+        }

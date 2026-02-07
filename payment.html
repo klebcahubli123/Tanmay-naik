@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Payment Page</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+    <div class="payment-container">
+        <h2>Select Payment Method</h2>
+
+        
+        <form action="orderc.html" method="get">
+            <ul class="payment-options">
+                <li>
+                    <label>
+                        <input type="checkbox" name="payment" value="card">
+                        Credit/Debit Card
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="payment" value="phonepay">
+                        Phone Pay (UPI)
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="payment" value="googlepay">
+                        Google Pay
+                    </label>
+                </li>
+                <li>
+                    <label>
+                        <input type="checkbox" name="payment" value="cod">
+                        Cash on Delivery
+                    </label>
+                </li>
+            </ul>
+
+            
+            <button type="submit">Proceed to Payment</button>
+        </form>
+    </div>
+
+</body>
+</html>
